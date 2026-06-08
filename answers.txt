@@ -1,0 +1,33 @@
+
+
+1. What is the slope?
+
+The slope is represented by the coefficients of the Linear Regression model. It indicates how much the predicted marks change when a feature increases by one unit while keeping the other features constant.
+
+2. What is the intercept?
+
+The intercept is the starting value of the regression equation. It represents the predicted marks when all feature values are zero.
+
+3. What do they mean?
+
+The coefficients show the impact of each feature on the final prediction. A positive coefficient means the feature increases the predicted marks, while a negative coefficient means it decreases them. The intercept acts as the baseline value from which predictions start.
+
+
+
+4. Which student had the highest prediction error?
+
+The student with the largest difference between Actual Marks and Predicted Marks had the highest prediction error. This can be identified by checking the maximum value in the Difference column of the comparison table.
+
+
+
+5. What is MAE?
+
+Mean Absolute Error (MAE) is a metric used to measure the average absolute difference between actual values and predicted values. A lower MAE indicates that the model's predictions are closer to the actual values.
+
+6. What is R² Score?
+
+R² Score, also known as the coefficient of determination, measures how well the model explains the variation in the target variable. Its value ranges from 0 to 1, with values closer to 1 indicating better performance.
+
+7. Is your model performing well?
+
+If the MAE value is low and the R² Score is close to 1, the model is performing well because its predictions are accurate and it explains most of the variation in the data.

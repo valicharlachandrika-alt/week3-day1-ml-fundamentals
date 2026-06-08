@@ -1,0 +1,33 @@
+MACHINE LEARNING WORKFLOW
+
+1. Data Collection
+
+Data collection is the first step in the machine learning process. Data is gathered from different sources such as surveys, websites, databases, and sensors. The collected data should be accurate and relevant to the problem being solved. In this project, a Student Performance Dataset was used. It contains information about study hours, attendance, assignments, and marks.
+
+2. Data Cleaning
+
+Data cleaning is the process of preparing data for analysis. It involves checking for missing values, duplicate records, and incorrect information. Clean data helps improve model accuracy. In this project, the dataset was already clean and did not contain missing values.
+
+3. Feature Selection
+
+Feature selection is the process of choosing important input variables for the model. Features help the model learn patterns from data. In this project, Study_Hours, Attendance, and Assignments were selected as features because they influence student marks.
+
+4. Train-Test Split
+
+The dataset is divided into training data and testing data. The training data is used to train the model, while the testing data is used to evaluate its performance. In this project, 80% of the data was used for training and 20% for testing.
+
+5. Model Training
+
+Model training is the process of teaching the machine learning algorithm using training data. In this project, Linear Regression was used. The model learns the relationship between the features and the target variable.
+
+6. Testing
+
+After training, the model is tested using unseen data. The model predicts results for the testing dataset. These predictions are compared with actual values to check performance.
+
+7. Evaluation
+
+Evaluation measures how well the model performs. Metrics such as Mean Absolute Error (MAE) and R² Score are used. A lower MAE and higher R² Score indicate better model performance.
+
+8. Prediction
+
+Prediction is the final step of the machine learning workflow. The trained model is used to predict marks for new student data. These predictions help in decision-making and future planning.
